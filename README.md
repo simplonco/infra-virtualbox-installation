@@ -4,8 +4,6 @@ description: "Installation de VirtualBox et activation de la virtualisation sur 
 show_toc: true
 ---
 
-# VirtualBox - Installation
-
 La virtualisation est une technologie qui permet de simuler les fonctionnalités matérielles pour installer un ou plusieurs systèmes d'exploitation sur une seule machine physique.
 Ces machines virtuelles peuvent être utiles dans de nombreux cas de figure. Par exemple pour tester un programme ou un service, et même pour analyser le comportement d'un programme dans le cadre de la sécurité informatique.
 Dans cette ressource, tu vas installer le logiciel Oracle VirtualBox sur Windows et/ou sur Linux, selon ton Système d'Exploitation.
